@@ -93,29 +93,6 @@
 
 ---
 
-## 📌 Featured Projects
-
-### 💊 [MediStocks — Medicine Expiry Management System](https://portifolio-drab-six-25.vercel.app/)
-> Full-stack pharmaceutical inventory platform to track medicine stock and automate expiry alerts.
-
-- Built custom **React hooks** for state management with real-time REST API updates
-- Designed pharmacist dashboard with stock and expiry visualization
-- Implemented **RBAC** and **AWS S3** for secure access and file storage
-
-`React.js` `FastAPI` `PostgreSQL` `AWS S3` `RBAC` — *Jan 2026*
-
----
-
-### 🎤 [Interview Copilot — Mock Interview Platform](https://portifolio-drab-six-25.vercel.app/)
-> Mock interview scheduling platform with verified professionals and peer-driven ranking.
-
-- Automated **interviewer verification and ranking** via peer reviews
-- Built secure **payment workflow** and resume upload using Flask + PostgreSQL
-
-`Flask` `React.js` `PostgreSQL` `JWT` — *Nov 2025*
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
