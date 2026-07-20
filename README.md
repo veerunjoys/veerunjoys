@@ -12,7 +12,7 @@
 - 🤝 &nbsp;Looking for help with **Python, FastAPI, React.js, Generative AI**
 - 💬 &nbsp;Ask me about **any technical stuff — Python, React, Java, AI**
 - 📬 &nbsp;Reach me at **veerusangani89@gmail.com**
-- 👨‍💻 &nbsp;Portfolio: [portifolio-drab-six-25.vercel.app](https://portifolio-drab-six-25.vercel.app/)
+- 👨‍💻 &nbsp;Portfolio: [([(https://veerunjoys-portifolio.vercel.app/))
 - 📄 &nbsp;Resume: [View Here](https://drive.google.com/file/d/1-BEGXAGazATjkH6o2SEpAVyC8WJhjg92/view?usp=drivesdk)
 - ⚡ &nbsp;*Building intelligent systems, one API at a time.*
 
