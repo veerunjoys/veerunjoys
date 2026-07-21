@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Veerabrahmam%20Sangani&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%C2%B7%20React.js%20%C2%B7%20Java%20%C2%B7%20Agentic%20AI&descAlignY=58&descSize=16&descColor=cccccc" width="100%" alt="Header"/>
+7<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Veerabrahmam%20Sangani&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%C2%B7%20React.js%20%C2%B7%20Java%20%C2%B7%20Agentic%20AI&descAlignY=58&descSize=16&descColor=cccccc" width="100%" alt="Header"/>
 
 ---
 
@@ -12,7 +12,7 @@
 - 🤝 &nbsp;Looking for help with **Python, FastAPI, React.js, Generative AI**
 - 💬 &nbsp;Ask me about **any technical stuff — Python, React, Java, AI**
 - 📬 &nbsp;Reach me at **veerusangani89@gmail.com**
-- 👨‍💻 &nbsp;Portfolio: [([(https://veerunjoys-portifolio.vercel.app/))
+- 👨‍💻 &nbsp;Portfolio: (https://veerunjoys-portifolio.vercel.app/))
 - 📄 &nbsp;Resume: [View Here](https://drive.google.com/file/d/1-BEGXAGazATjkH6o2SEpAVyC8WJhjg92/view?usp=drivesdk)
 - ⚡ &nbsp;*Building intelligent systems, one API at a time.*
 
